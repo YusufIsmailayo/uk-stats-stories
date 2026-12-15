@@ -1,5 +1,5 @@
 import os, urllib.request
-import pandas as pd, matplotlib
+import pandas as pd, matplotlib, matplotlib.ticker
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -49,14 +49,21 @@ print(t13[t13.iloc[:,0].astype(str).str.startswith(("Ketamine","Cannabis","Alcoh
 t52=pd.read_excel(F,engine="odf",sheet_name="Table_5_2",header=4)
 k=t52[t52.iloc[:,0].astype(str).str.startswith("Ketamine")]
 print("Primary ketamine by year:",{y:k[y+" (number)"].values[0] for y in years if y+" (number)" in k.columns and y>="2019-20"})
+# I keep the full main-problem series as well, because Chart 1 plots it next to the any-mention line.
+prim=pd.Series({y:k[y+" (number)"].values[0] for y in years if y+" (number)" in k.columns}).astype(float)
+print("Primary ketamine, full series:",{y:int(v) for y,v in prim.items()})
 
 # charts
 fig,ax=plt.subplots(figsize=(10,5.5))
-ax.plot(years,ket.values,marker="o",color="#7b2d8e")
-ax.set_ylim(0,1700); ax.set_title("Children reporting ketamine problems nearly tripled since 2021-22, then fell slightly: the first fall since 2020-21",fontsize=11)
-ax.set_ylabel("Children in treatment reporting ketamine (number)"); ax.set_xlabel("Financial year")
-ax.tick_params(axis="x",rotation=60)
+# I draw both ketamine lines: any mention (Table 5.3) and ketamine as the main problem (Table 5.2).
+ax.plot(years,ket.values,marker="o",color="#7b2d8e",label="Ketamine mentioned at all")
+ax.plot(list(prim.index),prim.values,marker="o",color="#e08a2c",label="Ketamine as the main problem")
+ax.set_ylim(0,1700); ax.set_title("In 2025-26, fewer children in treatment mentioned ketamine at all,\nbut more said it was their main problem",fontsize=11)
+ax.set_ylabel("Children in treatment (number)"); ax.set_xlabel("Financial year")
+ax.tick_params(axis="x",rotation=60); ax.yaxis.set_major_formatter(matplotlib.ticker.StrMethodFormatter("{x:,.0f}"))
+ax.legend(loc="upper left",frameon=False)
 for y in ["2021-22","2024-25","2025-26"]: ax.annotate(f"{int(ket[y]):,}",(y,ket[y]),textcoords="offset points",xytext=(0,8),ha="center")
+for y in ["2024-25","2025-26"]: ax.annotate(f"{int(prim[y]):,}",(y,prim[y]),textcoords="offset points",xytext=(0,-16),ha="center")
 fig.text(0.01,0.01,SRC,fontsize=7); fig.tight_layout(rect=(0,0.03,1,1)); fig.savefig(OUT+"chart-1-ketamine-trend.png",dpi=150); plt.close()
 
 fig,ax=plt.subplots(figsize=(10,5.5))
@@ -69,6 +76,7 @@ rr=r.sort_values("chg")
 fig,ax=plt.subplots(figsize=(10,6.5))
 cols=["#7b2d8e" if s=="Ketamine" else "#999999" for s in rr.index]
 ax.barh(rr.index,rr.chg,color=cols); ax.axvline(0,color="k",lw=.8)
-ax.set_title("Ketamine added 920 children since 2021-22, the fourth-largest rise after cannabis, nicotine and alcohol",fontsize=11)
+# I word the title as a change in children reporting, because the substance counts overlap.
+ax.set_title("920 more children reported ketamine in 2025-26 than in 2021-22:\nthe fourth-largest rise, after cannabis, nicotine and alcohol",fontsize=11)
 ax.set_xlabel("Change in children reporting each substance, 2021-22 to 2025-26 (number)"); ax.set_ylabel("Substance (any citation)")
 fig.text(0.01,0.01,SRC+"; children may report several substances",fontsize=7); fig.tight_layout(rect=(0,0.03,1,1)); fig.savefig(OUT+"chart-3-substance-change.png",dpi=150); plt.close()
