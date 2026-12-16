@@ -53,6 +53,15 @@ print("Primary ketamine by year:",{y:k[y+" (number)"].values[0] for y in years i
 prim=pd.Series({y:k[y+" (number)"].values[0] for y in years if y+" (number)" in k.columns}).astype(float)
 print("Primary ketamine, full series:",{y:int(v) for y,v in prim.items()})
 
+# I split the any-mention count into children whose main problem is ketamine and children who
+# named it alongside another main problem. Every child with ketamine as the main problem is also
+# in the any-mention count, so the difference is the second group. These are yearly counts, not
+# the same children tracked from one year to the next.
+print("\n== F4 any mention vs main problem, 2024-25 -> 2025-26 ==")
+for y in ["2024-25","2025-26"]:
+    print(y,"any",int(ket[y]),"main",int(prim[y]),"not main",int(ket[y]-prim[y]))
+print("change: any",int(ket["2025-26"]-ket["2024-25"]),"main",int(prim["2025-26"]-prim["2024-25"]),"not main",int((ket["2025-26"]-prim["2025-26"])-(ket["2024-25"]-prim["2024-25"])))
+
 # charts
 fig,ax=plt.subplots(figsize=(10,5.5))
 # I draw both ketamine lines: any mention (Table 5.3) and ketamine as the main problem (Table 5.2).
