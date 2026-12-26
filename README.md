@@ -2,11 +2,11 @@
 
 Data-led articles built from UK official statistics. Each folder is one story: the script that reproduces every figure and chart from the official data file, the analysis notes, and the charts.
 
-| Story | Data | Folder |
-|---|---|---|
-| Ketamine among children in drug and alcohol treatment, England, 2025 to 2026 | OHID, Children's substance misuse treatment 2025 to 2026 | [ketamine-children-2025-26](ketamine-children-2025-26/) |
-| The life expectancy gap between the UK's local areas, 2023 to 2025 | ONS, Life expectancy for local areas of the UK | [life-expectancy-uk-2023-25](life-expectancy-uk-2023-25/) |
-| Real pay, a register error, and the check that could not settle it, 2026 | ONS, Average weekly earnings; ONS and HMRC, PAYE Real Time Information | [pay-growth-register-error-2026](pay-growth-register-error-2026/) |
+| Story | Data | Folder | Article |
+|---|---|---|---|
+| Ketamine among children in drug and alcohol treatment, England, 2025 to 2026 | OHID, Children's substance misuse treatment 2025 to 2026 | [ketamine-children-2025-26](ketamine-children-2025-26/) | [Medium, 16 December 2026](https://medium.com/@yusufismail_91982/fewer-children-in-treatment-named-ketamine-more-said-it-was-the-main-problem-c6f09ce4508d) |
+| The life expectancy gap between the UK's local areas, 2023 to 2025 | ONS, Life expectancy for local areas of the UK | [life-expectancy-uk-2023-25](life-expectancy-uk-2023-25/) | Not yet published |
+| Real pay, a register error, and the check that could not settle it, 2026 | ONS, Average weekly earnings; ONS and HMRC, PAYE Real Time Information | [pay-growth-register-error-2026](pay-growth-register-error-2026/) | Not yet published |
 
 ## Rerunning a story
 
