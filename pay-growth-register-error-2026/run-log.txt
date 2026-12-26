@@ -1,0 +1,104 @@
+Using the saved figures published on 15 December 2026
+
+== Headline check, three months to 2026-10 ==
+AWE total pay growth: published 3.3 rebuilt 3.31
+AWE regular pay growth: published 3.4 rebuilt 3.36
+largest difference, total, whole period: 0.1
+largest difference, regular, whole period: 0.1
+PAYE RTI median pay, single month, 2026-11 : published 4.4 rebuilt 4.38
+
+== F1 is pay keeping up with prices? ==
+ONS real total pay growth (CPIH), last 12: {'2025-11': 0.8, '2025-12': 0.6, '2026-01': 0.8, '2026-02': 0.6, '2026-03': 1.1, '2026-04': 1.2, '2026-05': 1.2, '2026-06': 1.2, '2026-07': 1.0, '2026-08': 0.8, '2026-09': 0.4, '2026-10': -0.1}
+latest -0.1 ; previous negative reading: 2023-05 -1.1
+CPI growth, same three months 3.39 CPIH 3.52
+rebuilt real total pay, CPI: -0.08 ; with 0.2 points added to pay growth: 0.11
+rebuilt real total pay, CPIH: -0.21 ; with 0.2 points added to pay growth: -0.02
+average weekly pay a year earlier 736.0 ; 0.2% of it 1.47
+
+== F2 gap between PAYE RTI and AWE pay growth, percentage points ==
+months 134 2015-09 to 2026-10
+       mean pay vs AWE total  median pay vs AWE total  median pay vs AWE regular  mean pay vs AWE regular
+month                                                                                                    
+2015                   -1.04                    -1.06                      -0.84                    -0.83
+2016                   -0.71                    -0.28                      -0.27                    -0.71
+2017                    0.40                     0.05                       0.24                     0.58
+2018                    0.50                     0.43                       0.36                     0.43
+2019                   -0.46                     0.10                       0.04                    -0.51
+2020                    0.86                     1.13                       0.67                     0.40
+2021                    0.41                     0.16                       0.90                     1.14
+2022                   -0.03                     0.23                       1.10                     0.84
+2023                   -0.76                     0.28                       0.11                    -0.93
+2024                   -0.39                     0.63                       0.27                    -0.75
+2025                   -0.40                     0.37                       0.43                    -0.35
+2026                    0.40                     0.37                       0.85                     0.89
+before January 2026: lowest
+ mean pay vs AWE total       -1.99
+median pay vs AWE total     -1.78
+median pay vs AWE regular   -1.28
+mean pay vs AWE regular     -2.20 
+highest
+ mean pay vs AWE total        1.70
+median pay vs AWE total      2.11
+median pay vs AWE regular    1.46
+mean pay vs AWE regular      2.81 
+standard deviation
+ mean pay vs AWE total        0.74
+median pay vs AWE total      0.68
+median pay vs AWE regular    0.63
+mean pay vs AWE regular      0.93
+standard deviation without March 2020 to June 2022
+ mean pay vs AWE total        0.69
+median pay vs AWE total      0.62
+median pay vs AWE regular    0.54
+mean pay vs AWE regular      0.73
+
+== F3 the obvious alarm: gap away from its previous 12-month average, 3 months running, same direction ==
+mean pay vs AWE total | tolerance 0.2 | before 2026: 11 | 2026: {'2026-04': 'above'}
+mean pay vs AWE total | tolerance 0.5 | before 2026: 9 | 2026: {'2026-08': 'above'}
+   dates: {'2016-11': 'above', '2018-08': 'above', '2019-02': 'below', '2019-08': 'below', '2020-02': 'above', '2020-08': 'above', '2021-07': 'below', '2023-08': 'below', '2024-08': 'above'}
+   outside March 2020 to June 2022: 7
+mean pay vs AWE total | tolerance 0.75 | before 2026: 6 | 2026: {}
+mean pay vs AWE total | tolerance 1.0 | before 2026: 1 | 2026: {}
+mean pay vs AWE total | tolerance 1.25 | before 2026: 1 | 2026: {}
+median pay vs AWE total | tolerance 0.2 | before 2026: 13 | 2026: {}
+median pay vs AWE total | tolerance 0.5 | before 2026: 8 | 2026: {'2026-01': 'below'}
+median pay vs AWE total | tolerance 0.75 | before 2026: 7 | 2026: {}
+median pay vs AWE total | tolerance 1.0 | before 2026: 5 | 2026: {}
+median pay vs AWE total | tolerance 1.25 | before 2026: 0 | 2026: {}
+median pay vs AWE regular | tolerance 0.2 | before 2026: 16 | 2026: {'2026-01': 'below', '2026-04': 'above'}
+median pay vs AWE regular | tolerance 0.5 | before 2026: 6 | 2026: {'2026-05': 'above'}
+median pay vs AWE regular | tolerance 0.75 | before 2026: 3 | 2026: {}
+median pay vs AWE regular | tolerance 1.0 | before 2026: 1 | 2026: {}
+median pay vs AWE regular | tolerance 1.25 | before 2026: 0 | 2026: {}
+mean pay vs AWE regular | tolerance 0.2 | before 2026: 9 | 2026: {'2026-03': 'above'}
+mean pay vs AWE regular | tolerance 0.5 | before 2026: 8 | 2026: {'2026-04': 'above'}
+mean pay vs AWE regular | tolerance 0.75 | before 2026: 5 | 2026: {'2026-04': 'above'}
+mean pay vs AWE regular | tolerance 1.0 | before 2026: 5 | 2026: {'2026-04': 'above'}
+mean pay vs AWE regular | tolerance 1.25 | before 2026: 2 | 2026: {}
+months tested before 2026: 112
+
+== F4 plant an error of known size and see how often the alarm goes off within 10 months ==
+mean pay vs AWE total | tolerance 0.5 | 103 start months | {0: '38%', 0.2: '37%', 0.5: '38%', 1.0: '58%', 1.5: '79%', 2.0: '83%'}
+mean pay vs AWE total | tolerance 0.75 | 103 start months | {0: '22%', 0.2: '25%', 0.5: '37%', 1.0: '46%', 1.5: '68%', 2.0: '85%'}
+mean pay vs AWE total | tolerance 1.0 | 103 start months | {0: '10%', 0.2: '24%', 0.5: '28%', 1.0: '44%', 1.5: '59%', 2.0: '83%'}
+median pay vs AWE total | tolerance 0.5 | 103 start months | {0: '39%', 0.2: '45%', 0.5: '66%', 1.0: '87%', 1.5: '87%', 2.0: '90%'}
+median pay vs AWE total | tolerance 0.75 | 103 start months | {0: '24%', 0.2: '36%', 0.5: '44%', 1.0: '78%', 1.5: '90%', 2.0: '94%'}
+median pay vs AWE total | tolerance 1.0 | 103 start months | {0: '19%', 0.2: '19%', 0.5: '31%', 1.0: '49%', 1.5: '83%', 2.0: '93%'}
+median pay vs AWE regular | tolerance 0.5 | 103 start months | {0: '29%', 0.2: '47%', 0.5: '71%', 1.0: '89%', 1.5: '94%', 2.0: '95%'}
+median pay vs AWE regular | tolerance 0.75 | 103 start months | {0: '10%', 0.2: '17%', 0.5: '38%', 1.0: '80%', 1.5: '96%', 2.0: '99%'}
+median pay vs AWE regular | tolerance 1.0 | 103 start months | {0: '10%', 0.2: '10%', 0.5: '13%', 1.0: '50%', 1.5: '82%', 2.0: '96%'}
+mean pay vs AWE regular | tolerance 0.5 | 103 start months | {0: '32%', 0.2: '40%', 0.5: '49%', 1.0: '62%', 1.5: '78%', 2.0: '80%'}
+mean pay vs AWE regular | tolerance 0.75 | 103 start months | {0: '22%', 0.2: '33%', 0.5: '37%', 1.0: '53%', 1.5: '70%', 2.0: '80%'}
+mean pay vs AWE regular | tolerance 1.0 | 103 start months | {0: '27%', 0.2: '27%', 0.5: '32%', 1.0: '43%', 1.5: '64%', 2.0: '80%'}
+all 12 versions, lowest / average / highest % of start months with an alarm
+  planted 0: 10 / 24 / 39
+  planted 0.2: 10 / 30 / 47
+  planted 0.5: 13 / 40 / 71
+  planted 1.0: 43 / 61 / 89
+  planted 1.5: 59 / 79 / 96
+  planted 2.0: 80 / 88 / 99
+  extra alarms from a 0.2 error, points: lowest -1 average 6 highest 17
+
+== F5 the same fault, upstream and downstream (ONS and HMRC statement, 15 December 2026) ==
+change in register employment, January 2026 against December 2025: under 20 employees 3.2 larger -0.6 apart by 3.8
+effect on pay growth 0.2 ; ratio 19
