@@ -9,3 +9,6 @@ __pycache__/
 
 # Social and preview cards, kept local
 */cards/
+
+# Working drafts saved by Claude, kept local
+Claude outputs/
