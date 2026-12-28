@@ -1,5 +1,7 @@
 # Real pay, a register error, and the check that could not settle it
 
+**Read the article:** [Real pay fell by 0.1%. The possible error is twice that.](https://medium.com/@yusufismail_91982/real-pay-fell-by-0-1-the-possible-error-is-twice-that-91ab38fcff01) (Medium, 26 December 2026)
+
 **Question:** ONS says a change to HMRC payroll records may have understated pay growth by around 0.2 percentage points in 2026. Could comparing the two official pay measures have caught it?
 
 **Short answer:** not reliably. The gap between the two measures had already ranged from -2.0 to +1.7 points before 2026. Across 12 versions of a simple alarm, a planted 0.2 point error set it off 30% of the time on average, against 24% with no error at all. The error still matters: real total pay growth was -0.1% in August to October 2026, smaller than the possible error.
