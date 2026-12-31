@@ -1,5 +1,7 @@
 # The life expectancy gap between the UK's local areas, 2023 to 2025
 
+**Read the article:** [Is the life expectancy gap getting wider?](https://yusufismail.co.uk/stories/life-expectancy) (yusufismail.co.uk, December 2026)
+
 **Question:** is the gap in life expectancy between the UK's local areas wider than before the pandemic, and where is it widest?
 
 **Short answer:** yes, a little. On the official measure the gap is 7.0 years for men and 6.1 for women, 0.6 and 0.7 years wider than in 2017 to 2019. The very highest and lowest areas have not pulled further apart. Seven of the ten lowest areas are in Scotland; all ten highest are in England.
