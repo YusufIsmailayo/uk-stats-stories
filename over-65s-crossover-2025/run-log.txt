@@ -1,0 +1,67 @@
+== 1. UK, under 18 v 65 and over
+           u18       o65      gap
+1971  15798121   7408164 -8389957
+1981  14471914   8475632 -5996282
+1991  13119654   9058984 -4060670
+2001  13356998   9372838 -3984160
+2011  13446180  10458186 -2987994
+2015  13673451  11558991 -2114460
+2016  13753735  11745243 -2008492
+2017  13797009  11905646 -1891363
+2018  13832172  12063790 -1768382
+2019  13866815  12258641 -1608174
+2020  13857399  12375743 -1481656
+2021  13820535  12543732 -1276803
+2022  13914347  12749059 -1165288
+2023  14024220  12955234 -1068986
+2024  14089248  13202900  -886348
+2025  13999272  13460704  -538568
+any year 1971-2025 with 65+ ahead of under 18: False | largest under-18 count since 2000: 14089248 in 2024
+change 2011-2025: under 18 +553092, 65+ +3002518, gap +2449426, share from 65+ growth 123%
+change 2024-2025: under 18 -89976, 65+ +257804, gap +347780, share from 65+ growth 74%
+== definitions: first year 65+ exceeds children defined as under N, and mid-2025 gap
+under 15: first year 2014; mid-2025 gap +1965898; always ahead since then: True
+under 16: first year 2020; mid-2025 gap +1130250; always ahead since then: True
+under 18: first year None; mid-2025 gap -538568; always ahead since then: None
+under 20: first year None; mid-2025 gap -2143209; always ahead since then: None
+== before 1971: 65+ against under 15s (fewer than under 18s, so a stricter test)
+UK quinary | ages [0.0, 5.0, 10.0, 15.0] to 85.0 | years Mid-1953 to Mid-1970 | highest ratio 65+ / under 15: 0.54 in Mid-1970
+GB quinary | ages [0.0, 5.0, 10.0, 15.0] to 85.0 | years Mid-1937 to Mid-1960 | highest ratio 65+ / under 15: 0.51 in Mid-1960
+E&W quinary | ages [0.0, 1.0, 2.0, 3.0] to 85.0 | years Mid-1911 to Mid-1960 | highest ratio 65+ / under 15: 0.52 in Mid-1960
+== 2. crossover date
+             variant  proj gap 2025  proj gap 2026 as published  rolled gap 2026 from mid-2025 estimate
+           principal        -716374        -291305  01 Mar 2027          -113499            03 Oct 2026
+       low migration        -716374        -273190  02 Feb 2027           -95384            14 Sep 2026
+      high migration        -716374        -323913  26 Apr 2027          -146107            12 Nov 2026
+  zero net migration        -672529        -215275  11 Dec 2026           -81314            31 Aug 2026
+ low life expectancy        -716374        -291362  01 Mar 2027          -113556            03 Oct 2026
+high life expectancy        -716374        -291220  28 Feb 2027          -113414            03 Oct 2026
+       low fertility        -716370        -276899  05 Feb 2027           -99097            16 Sep 2026
+      high fertility        -716370        -305241  27 Mar 2027          -127439            21 Oct 2026
+principal, mid-2027: under 18 13818790, 65+ 13963541
+mid-2025, estimate minus projection: under 18 -139235, 65+ +38571
+mid-2024, latest estimate minus projection base: under 18 -169936, 65+ +41234
+annual narrowing of the gap, last five years: {2021: 204853, 2022: 111515, 2023: 96302, 2024: 182638, 2025: 347780}
+at the 2024-25 pace (347780 a year): 16 Jan 2027
+2024-25 narrowing: projected 381144, estimated 347780
+== 3. nations
+ENGLAND first year None | mid-2025 under 18 11957603, 65+ 11234391, gap -723212
+WALES first year 2016 | mid-2025 under 18 608918, 65+ 705065, gap +96147
+SCOTLAND first year 2018 | mid-2025 under 18 1001706, 65+ 1164763, gap +163057
+NORTHERN IRELAND first year None | mid-2025 under 18 431045, 65+ 356485, gap -74560
+== 4. local authority areas (April 2023 boundaries)
+areas 361
+ahead by year: {2011: 85, 2012: 97, 2013: 109, 2014: 122, 2015: 127, 2016: 134, 2017: 140, 2018: 150, 2019: 155, 2020: 160, 2021: 171, 2022: 175, 2023: 175, 2024: 182, 2025: 191}
+by country 2025: {'E': (143, 296), 'N': (2, 11), 'S': (27, 32), 'W': (19, 22)}
+share of UK population in crossed areas: 2011 19.0%, 2025 42.9%
+lowest: [('Barking and Dagenham', 0.31), ('Tower Hamlets', 0.34), ('Newham', 0.37), ('Slough', 0.37), ('Manchester', 0.45), ('Hackney', 0.46), ('Luton', 0.46), ('Waltham Forest', 0.52)]
+highest: [('North Norfolk', 2.44), ('City of London', 2.16), ('East Lindsey', 2.04), ('Rother', 2.0), ('Isle of Wight', 1.92), ('Derbyshire Dales', 1.87), ('New Forest', 1.87), ('Dorset', 1.85), ('West Devon', 1.85), ('Fylde', 1.83), ('Isles of Scilly', 1.81), ('Argyll and Bute', 1.8)]
+crossed 2024-25: ['Plymouth', 'Uttlesford', 'Hart', 'Boston', 'Surrey Heath', 'Tandridge', 'Barnsley', 'Westminster', 'Aberdeen City'] | crossed back 2024-25: []
+ahead in 2011 but not in 2025: []
+areas that ever crossed back: ['Oadby and Wigston', 'Boston', 'Waverley']
+closest, not yet crossed: [('Warrington', -152), ('Ashfield', -230), ('East Renfrewshire', -288), ('Mansfield', -385), ('Oadby and Wigston', -397), ('West Berkshire', -403), ('Warwick', -475), ('Causeway Coast and Glens', -487)]
+areas that crossed since 2011: 106 | of these, under-18 count higher in 2025 than 2011: 55 | their totals: under 18 -1182, 65+ +868253
+all areas: under-18 up since 2011 in 233 ; 65+ up in 361
+Barking and Dagenham {'under18_2011': 53814, 'over65_2011': 19339, 'under18_2025': 65362, 'over65_2025': 20520, 'ratio_2025': 0.314, 'first_year_ahead': ''}
+North Norfolk {'under18_2011': 16925, 'over65_2011': 29431, 'under18_2025': 15133, 'over65_2025': 36957, 'ratio_2025': 2.442, 'first_year_ahead': 2011}
+check: areas sum to UK, under 18 True, 65+ True
